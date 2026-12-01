@@ -1,5 +1,7 @@
 # AIOps Field Notes MCP server
 
+[![getlarkwright/aiops-field-notes-mcp MCP server](https://glama.ai/mcp/servers/getlarkwright/aiops-field-notes-mcp/badges/score.svg)](https://glama.ai/mcp/servers/getlarkwright/aiops-field-notes-mcp)
+
 Four things I kept doing by hand while running AI in production, turned into tools an agent can call:
 price a model before committing a budget, size a GPU before ordering one, review an MCP config before
 trusting it, and explain what changed in a network device config.
